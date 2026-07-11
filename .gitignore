@@ -1,0 +1,15 @@
+node_modules/
+.runtime/
+user-data/
+debug/
+
+*.log
+*.pid
+comment-history.json
+comment-observations.jsonl
+praise-comment-history.json
+successful-reply-history.json
+
+.DS_Store
+Thumbs.db
+
